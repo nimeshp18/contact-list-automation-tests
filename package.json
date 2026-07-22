@@ -1,0 +1,23 @@
+{
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.0.1"
+  },
+  "name": "qa-foundational",
+  "version": "1.0.0",
+  "description": "1. QA vs. QC vs. Software Testing\r 2. Goals and Expectations of QA\r 3. Test Methodologies (Black-Box vs. White-Box)\r 4. Automation in Software Testing",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "dependencies": { 
+    "playwright": "^1.61.1",
+    "playwright-core": "^1.61.1"
+  },
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
